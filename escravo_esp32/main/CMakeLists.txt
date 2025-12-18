@@ -1,0 +1,12 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "aplicacao/app_logic.c"
+    INCLUDE_DIRS
+        "."
+        "aplicacao"
+    REQUIRES
+        i2c_config
+        aht10
+        espnow_comm
+)

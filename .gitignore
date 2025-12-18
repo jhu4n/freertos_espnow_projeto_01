@@ -1,0 +1,18 @@
+# ESP-IDF
+build/
+sdkconfig.old
+sdkconfig.defaults
+*.bin
+*.elf
+*.map
+
+# VSCode
+.vscode/
+.settings/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Python / cache
+__pycache__/
